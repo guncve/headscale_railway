@@ -16,7 +16,9 @@ PORT="${PORT:-8080}"
 PUBLIC_DOMAIN="${RAILWAY_PUBLIC_DOMAIN:-}"
 BASE_DOMAIN="${HEADSCALE_BASE_DOMAIN:-example.com}"
 
-if [ -n "$PUBLIC_DOMAIN" ]; then
+if [ -n "${HEADSCALE_SERVER_URL:-}" ]; then
+  SERVER_URL="$HEADSCALE_SERVER_URL"
+elif [ -n "$PUBLIC_DOMAIN" ]; then
   SERVER_URL="https://${PUBLIC_DOMAIN}"
 else
   SERVER_URL="http://localhost:${PORT}"
