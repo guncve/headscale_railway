@@ -2,8 +2,6 @@
 
 An open source, self-hosted implementation of the Tailscale control server — deploy your own private WireGuard mesh VPN on Railway in one click.
 
-[![Deploy to Railway](https://railway.app/button.svg)](https://railway.com/deploy/headscale-1)
-
 ## Why Deploy
 
 Headscale lets you run your own Tailscale control plane: no third-party coordination server, full control over your tailnet. This template runs the official Headscale server on a single Railway service with one persistent volume. Railway terminates TLS automatically, so clients connect to a proper `https://` endpoint with zero certificate configuration.
